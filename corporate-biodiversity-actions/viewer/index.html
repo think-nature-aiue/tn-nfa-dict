@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporate biodiversity actions — index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <circle cx="9" cy="17" r="4.4" class="bm-a"/>
+          <circle cx="25" cy="17" r="4.4" class="bm-b"/>
+          <path d="M12.4 17 H21.6" class="bm-link"/>
+          <path d="M19.4 14.4 L22 17 L19.4 19.6" class="bm-arrow"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <h1 id="brand-title">Corporate biodiversity actions</h1>
+        <p id="brand-sub">what companies do — mapped to the atlas</p>
+      </div>
+    </div>
+
+    <div class="search">
+      <input id="search-input" type="search"
+             placeholder="Search actions, sources, atlas terms  (press /)"
+             autocomplete="off" spellcheck="false" aria-label="Search" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+
+    <a id="atlas-link" class="atlas-btn" href="#" target="_blank" rel="noopener">
+      Open the atlas
+      <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10 L10 4 M5.5 4 H10 V8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </header>
+
+  <main class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Categories">
+      <div class="rail-head">Categories</div>
+      <div id="cat-rail" class="cat-rail"></div>
+    </aside>
+
+    <section id="list" class="list" aria-label="Actions"></section>
+    <section id="detail" class="detail" tabindex="-1"></section>
+  </main>
+
+  <div id="loading" class="loading">Loading actions…</div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

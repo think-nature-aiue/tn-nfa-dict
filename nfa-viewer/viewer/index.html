@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature-friendly Actions — atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div class="brand-text">
+        <h1 id="brand-title">Nature-friendly Actions</h1>
+        <p id="brand-sub">a browsable atlas</p>
+      </div>
+    </div>
+
+    <nav class="sections" role="tablist" aria-label="Sections">
+      <button class="section-tab" data-section="actions" role="tab">Actions</button>
+      <button class="section-tab" data-section="data" role="tab">Data types</button>
+      <button class="section-tab" data-section="targets" role="tab">Targets &amp; timing</button>
+    </nav>
+
+    <div class="search">
+      <input id="search-input" type="search" placeholder="Search actions &amp; data  (press /)"
+             autocomplete="off" spellcheck="false" aria-label="Search" />
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Navigation">
+      <div id="nav-tree" class="nav-tree"></div>
+    </aside>
+    <section id="detail" class="detail" tabindex="-1"></section>
+  </main>
+
+  <div id="loading" class="loading">Loading data…</div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

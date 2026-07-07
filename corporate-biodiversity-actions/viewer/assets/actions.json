@@ -1,0 +1,1340 @@
+{
+  "meta": {
+    "title": "Corporate biodiversity actions",
+    "subtitle": "Concrete company actions, mapped to the Nature-friendly Actions atlas",
+    "language": "en",
+    "generatedAt": "2026-07-04T16:03:11",
+    "source": "corporate_actions.xlsx",
+    "nfaBase": "../../nfa-viewer/viewer/",
+    "nfaLinked": true,
+    "counts": {
+      "actions": 51,
+      "categories": 10,
+      "nfaNodesReferenced": 37
+    }
+  },
+  "categories": [
+    "Land & site stewardship",
+    "Protected areas & OECM",
+    "Habitat restoration & creation",
+    "Species & ongoing management",
+    "Siting, impact avoidance & offsets",
+    "Operations: pollution, resources, disturbance",
+    "Supply chain & sourcing",
+    "Products & the built environment",
+    "Knowledge, monitoring & disclosure",
+    "Finance, policy & engagement"
+  ],
+  "actions": [
+    {
+      "id": "CA-001",
+      "category": "Land & site stewardship",
+      "action": "Manage company-owned forest for biodiversity",
+      "description": "A firm owns woodland (a 'company forest' / 社有林, watershed forest, or legacy timberland) and manages it to keep it in good ecological condition rather than purely for yield.",
+      "bridge": "Ongoing, repeated stewardship that keeps an existing habitat in roughly its current good state is 'habitat management / maintenance' in the atlas — the regular management (thinning, cutting cycles, deadwood retention) that a semi-natural woodland needs to stay what it is.",
+      "sources": "Corporate sustainability / integrated reports; TNFD nature disclosures; Japan MoE 30by30 'company forest' (企業の森) examples.",
+      "tags": "forest woodland 社有林 watershed timberland stewardship",
+      "links": [
+        {
+          "id": "2.3.2.2.1",
+          "role": "primary",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        },
+        {
+          "id": "2.3.2.2",
+          "role": "also",
+          "name": "Active ongoing management (for maintenance)",
+          "short": "Ongoing management to keep a habitat or population approximately as it is",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-002",
+      "category": "Land & site stewardship",
+      "action": "Install and run a biotope on factory or office grounds",
+      "description": "Building a pond, meadow or small woodland patch on plant/HQ grounds (a 'factory biotope') and maintaining it as habitat for local species.",
+      "bridge": "A biotope built on developed land is a small, deliberately constructed ecosystem — the atlas calls this 'creation of novel ecosystems': you are not restoring a lost historical habitat so much as assembling a new functioning one, then maintaining it.",
+      "sources": "Site environmental reports; JBIB Land Use Score Card; ABINC certification; MoE 自然共生サイト creation-type (創出タイプ) cases.",
+      "tags": "biotope factory grounds pond meadow ビオトープ green space",
+      "links": [
+        {
+          "id": "2.3.1.1.2",
+          "role": "primary",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.2.2.1",
+          "role": "also",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        },
+        {
+          "id": "2.3.1.2.2",
+          "role": "also",
+          "name": "Stepping stones",
+          "short": "Restore small habitat patches between larger ones to facilitate the movement of animals between bigger habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-003",
+      "category": "Land & site stewardship",
+      "action": "Convert lawns / amenity turf to native planting",
+      "description": "Replacing mown amenity grass and ornamental beds on corporate campuses with native, pollinator-friendly vegetation.",
+      "bridge": "Turning managed turf into a native plant community builds a new, more valuable habitat on the same footprint — a created ecosystem that then needs its own (lighter) ongoing management.",
+      "sources": "Site biodiversity plans; No Mow / pollinator-planting programmes; corporate ESG disclosures.",
+      "tags": "native planting lawn turf pollinator campus grounds",
+      "links": [
+        {
+          "id": "2.3.1.1.2",
+          "role": "primary",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.2.2.1",
+          "role": "also",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-004",
+      "category": "Land & site stewardship",
+      "action": "Green roofs, green walls and roof gardens",
+      "description": "Adding vegetated roofs and walls to buildings, partly for insulation and stormwater but also to host plants and insects.",
+      "bridge": "A green roof is a constructed habitat where none existed — a novel ecosystem; in a built-up matrix a network of them can also act as 'stepping stones' that let mobile species cross the cityscape.",
+      "sources": "Green-building certifications (LEED/CASBEE); city greening ordinances; corporate facilities reporting.",
+      "tags": "green roof green wall roof garden stepping stone urban",
+      "links": [
+        {
+          "id": "2.3.1.1.2",
+          "role": "primary",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.1.2.2",
+          "role": "also",
+          "name": "Stepping stones",
+          "short": "Restore small habitat patches between larger ones to facilitate the movement of animals between bigger habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-005",
+      "category": "Land & site stewardship",
+      "action": "Keep and manage on-site wetlands, ponds and streams",
+      "description": "Retaining natural water features on owned land and managing water level, banks and vegetation so they stay ecologically functional.",
+      "bridge": "Actively keeping an existing wetland in good condition — managing water and vegetation year after year — is maintenance management: the point is to hold the habitat approximately as it is, not to let it drift or dry out.",
+      "sources": "Site water/biodiversity management plans; Ramsar-adjacent stewardship; TNFD location disclosures.",
+      "tags": "wetland pond stream water management maintenance",
+      "links": [
+        {
+          "id": "2.3.2.2.1",
+          "role": "primary",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        },
+        {
+          "id": "2.3.2.1.1",
+          "role": "also",
+          "name": "Mitigate specific threats / pressures",
+          "short": "Targeted action to counteract specific pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-006",
+      "category": "Protected areas & OECM",
+      "action": "Register a corporate site as a Nature Coexistence Site (自然共生サイト / OECM)",
+      "description": "Getting company land (forest, factory greenbelt, water-source woodland) certified under Japan's 自然共生サイト scheme so it counts toward 30by30 and is logged internationally as an OECM.",
+      "bridge": "Formally designating land so it is recognised and counted as conserved area expands the protected-area network — 'increase the number and size of reserves' — even when the land stays privately owned and in use (an OECM rather than a strict reserve).",
+      "sources": "Japan MoE 地域生物多様性増進法 認定 (自然共生サイト, maintain/restore/create types); 30by30 Alliance; UNEP-WCMC WD-OECM registration.",
+      "tags": "自然共生サイト OECM 30by30 protected area reserve certification",
+      "links": [
+        {
+          "id": "2.2.1.1",
+          "role": "primary",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        },
+        {
+          "id": "2.2.1.2",
+          "role": "also",
+          "name": "Ensure coverage for individual species and habitat types",
+          "short": "Design protected areas so that coverage is improved for species and habitats that are seen to have inadequate conservation status",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.2"
+        },
+        {
+          "id": "2.3.2.2.1",
+          "role": "also",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-007",
+      "category": "Protected areas & OECM",
+      "action": "Expand or buffer an existing protected area with adjacent company land",
+      "description": "Adding company-held parcels next to an existing park or reserve, or dedicating them as a buffer, to enlarge the effective protected footprint.",
+      "bridge": "Enlarging a reserve by annexing neighbouring land is the most direct form of 'increase number and size of reserves'; used as a buffer, it also softens land use around the core area.",
+      "sources": "Land dedication / easement disclosures; national park adjacency programmes; conservation NGO partnerships.",
+      "tags": "buffer expansion easement adjacency reserve enlarge",
+      "links": [
+        {
+          "id": "2.2.1.1",
+          "role": "primary",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        },
+        {
+          "id": "2.3.2.1.2",
+          "role": "also",
+          "name": "Buffer protected areas / soften land-use in the habitat matrix",
+          "short": "Establish low-intensity land use zones around and between protected areas to stop habitat deterioration and reduce disturbance inside the protected areas themselves.\n\nAgro-forestry schemes are one example of reduced-intensity activity.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-008",
+      "category": "Protected areas & OECM",
+      "action": "Donate or place a conservation easement on high-value land",
+      "description": "Giving land to a trust/agency, or attaching a permanent conservation easement, so a biodiverse parcel is protected in perpetuity.",
+      "bridge": "Choosing to lock up a parcel precisely because it holds rare species or an under-protected habitat type improves 'coverage for individual species and habitat types' — protection targeted where the network has gaps, not just more hectares.",
+      "sources": "Land-trust transfer records; conservation easement filings; biodiversity offset registries where relevant.",
+      "tags": "easement donation land trust rare species coverage gap",
+      "links": [
+        {
+          "id": "2.2.1.2",
+          "role": "primary",
+          "name": "Ensure coverage for individual species and habitat types",
+          "short": "Design protected areas so that coverage is improved for species and habitats that are seen to have inadequate conservation status",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.2"
+        },
+        {
+          "id": "2.2.1.1",
+          "role": "also",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-009",
+      "category": "Protected areas & OECM",
+      "action": "Protect a migratory stopover or seasonal-use site on company land",
+      "description": "Managing a site that animals use only part of the year (a coastal mudflat, a roost, a spawning reach) so it stays available across the network of places those species need.",
+      "bridge": "Some species rely on a chain of sites across a season or a migration; protecting one link so the whole landscape-scale network keeps working is 'reserves for species persistence at landscape/seascape scale'.",
+      "sources": "Flyway/EAAFP site data; fisheries habitat disclosures; species monitoring reports.",
+      "tags": "migratory stopover roost spawning landscape network flyway",
+      "links": [
+        {
+          "id": "2.2.2.1",
+          "role": "primary",
+          "name": "Reserves for species persistence at landscape / seascape scale",
+          "short": "Design of reserve networks to support species that have e.g. annual migrations or which utilize patchily occurring temporary habitats",
+          "url": "../../nfa-viewer/viewer/#action/2.2.2.1"
+        },
+        {
+          "id": "2.2.2",
+          "role": "also",
+          "name": "Protection of dynamic distributions",
+          "short": "Design protected area networks that help species that change locations following the seasons, natural succession, or climate warming.",
+          "url": "../../nfa-viewer/viewer/#action/2.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-010",
+      "category": "Habitat restoration & creation",
+      "action": "Restore degraded habitat back toward its natural state",
+      "description": "Actively rebuilding a habitat that was damaged — replanting native trees, re-wetting drained ground, reprofiling a stream — aiming at the ecosystem that historically belonged there.",
+      "bridge": "When the goal is to return a place toward the habitat type that was historically there, the atlas calls it 'habitat restoration' — improving structural condition so the system recovers toward a more natural state.",
+      "sources": "Restoration project reports; SER restoration principles; MoE 自然共生サイト restore-type (回復タイプ); mine/quarry rehabilitation disclosures.",
+      "tags": "restoration replanting rewetting recovery native historical",
+      "links": [
+        {
+          "id": "2.3.1.1.1",
+          "role": "primary",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        },
+        {
+          "id": "2.3.1.1",
+          "role": "also",
+          "name": "Improve habitat condition",
+          "short": "Take actions that allow habitat condition to recover",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-011",
+      "category": "Habitat restoration & creation",
+      "action": "Rehabilitate a closed mine, quarry or industrial site",
+      "description": "After extraction or operations end, re-shaping and re-vegetating the land to bring back living habitat.",
+      "bridge": "Post-closure rehabilitation improves the site's structural condition so a habitat can re-establish — restoration where a former habitat is the target, or novel-ecosystem creation where the pre-disturbance state can't realistically return.",
+      "sources": "Mine closure / rehabilitation plans; ICMM guidance; land-use change disclosures.",
+      "tags": "mine quarry rehabilitation closure revegetation brownfield",
+      "links": [
+        {
+          "id": "2.3.1.1.1",
+          "role": "primary",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        },
+        {
+          "id": "2.3.1.1.2",
+          "role": "also",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-012",
+      "category": "Habitat restoration & creation",
+      "action": "Reforest / afforest company or leased land",
+      "description": "Planting trees to re-establish forest cover, ideally with native, mixed species rather than single-species plantation.",
+      "bridge": "Re-establishing native forest is restoration toward a historical habitat; where it's also framed as carbon sequestration it doubles as participation in climate mitigation (resisting climate-change effects).",
+      "sources": "Afforestation project docs; carbon-project registries (verify biodiversity co-benefits); FSC-linked planting.",
+      "tags": "reforestation afforestation tree planting native forest carbon",
+      "links": [
+        {
+          "id": "2.3.1.1.1",
+          "role": "primary",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        },
+        {
+          "id": "2.3.1.1.3.6",
+          "role": "also",
+          "name": "Resist negative effects of climate change",
+          "short": "Includes 1) participation in CO2 reductions and 2) proactive planning of Nature-Friendly Actions, anticipating climate warming.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.6"
+        }
+      ]
+    },
+    {
+      "id": "CA-013",
+      "category": "Habitat restoration & creation",
+      "action": "Create or rebuild wetlands, ponds and rain gardens",
+      "description": "Digging new ponds, constructing treatment/rain-garden wetlands, or rebuilding lost marsh as working habitat.",
+      "bridge": "A constructed wetland that didn't previously exist is a created (novel) ecosystem; if it rebuilds a marsh that historically stood there, it's restoration. Either way it's deliberate habitat-building.",
+      "sources": "Green-infrastructure reporting; constructed-wetland studies; site drainage/biodiversity plans.",
+      "tags": "wetland pond rain garden constructed created marsh",
+      "links": [
+        {
+          "id": "2.3.1.1.2",
+          "role": "primary",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.1.1.1",
+          "role": "also",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-014",
+      "category": "Habitat restoration & creation",
+      "action": "Build wildlife corridors between habitat patches",
+      "description": "Creating continuous strips of habitat (hedgerows, riparian buffers, planted verges) that physically link otherwise isolated green areas on or around company land.",
+      "bridge": "Linking isolated patches with continuous habitat so animals can move between them is a 'dispersal corridor' — a landscape-level action that improves connectivity rather than any single patch.",
+      "sources": "Landscape/green-network plans; ecological connectivity studies; regional biodiversity strategies.",
+      "tags": "corridor hedgerow riparian connectivity green network",
+      "links": [
+        {
+          "id": "2.3.1.2.1",
+          "role": "primary",
+          "name": "Dispersal corridors",
+          "short": "Create habitat corridors to facilitate the dispersal of animals between habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.1"
+        },
+        {
+          "id": "2.3.1.2",
+          "role": "also",
+          "name": "Improve connectivity",
+          "short": "Landscape-level actions to improve the success of animals moving between populations",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-015",
+      "category": "Habitat restoration & creation",
+      "action": "Provide stepping-stone habitat across a developed landscape",
+      "description": "Placing a series of small green patches (pocket parks, planted rooftops, retention basins) so mobile species can hop across a built-up area even without a continuous corridor.",
+      "bridge": "Where a continuous corridor isn't possible, a chain of small patches lets mobile species cross in stages — the atlas's 'stepping stones' approach to connectivity.",
+      "sources": "Urban greening plans; pollinator-highway initiatives; city ecological-network mapping.",
+      "tags": "stepping stones pocket park connectivity urban mobile species",
+      "links": [
+        {
+          "id": "2.3.1.2.2",
+          "role": "primary",
+          "name": "Stepping stones",
+          "short": "Restore small habitat patches between larger ones to facilitate the movement of animals between bigger habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.2"
+        },
+        {
+          "id": "2.3.1.2",
+          "role": "also",
+          "name": "Improve connectivity",
+          "short": "Landscape-level actions to improve the success of animals moving between populations",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-016",
+      "category": "Habitat restoration & creation",
+      "action": "Remove in-river barriers (weirs, disused dams, culverts)",
+      "description": "Taking out or retrofitting structures that block fish and sediment movement in waterways the company owns or affects.",
+      "bridge": "Removing dams, weirs or bad culverts reconnects a waterway so aquatic species can move again — the atlas's 'dispersal barrier removal', a connectivity action focused on taking obstacles out.",
+      "sources": "River-restoration reports; fish-passage / barrier-removal programmes; hydropower relicensing disclosures.",
+      "tags": "barrier removal dam weir culvert fish passage river",
+      "links": [
+        {
+          "id": "2.3.1.2.3",
+          "role": "primary",
+          "name": "Dispersal barrier removal",
+          "short": "Removal of barriers such as dams in waterways",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.3"
+        },
+        {
+          "id": "2.3.1.2",
+          "role": "also",
+          "name": "Improve connectivity",
+          "short": "Landscape-level actions to improve the success of animals moving between populations",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-017",
+      "category": "Species & ongoing management",
+      "action": "Control invasive alien species on managed land",
+      "description": "Removing or suppressing invasive plants and animals (e.g. bamboo, knotweed, invasive fish) that degrade habitat on sites the company manages.",
+      "bridge": "Cutting back an invasive that is out-competing native species removes a widespread pressure so the habitat can recover — 'control alien invasive species'.",
+      "sources": "Site invasive-management plans; IUCN ISSG guidance; national invasive-species programmes.",
+      "tags": "invasive alien species control removal eradication weeds",
+      "links": [
+        {
+          "id": "2.3.1.1.3.4",
+          "role": "primary",
+          "name": "Control alien invasive species",
+          "short": "Reduce pressures from invasive species",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.4"
+        },
+        {
+          "id": "2.3.2.1.1",
+          "role": "also",
+          "name": "Mitigate specific threats / pressures",
+          "short": "Targeted action to counteract specific pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-018",
+      "category": "Species & ongoing management",
+      "action": "Run pollinator and beneficial-insect programmes",
+      "description": "Keeping hives, sowing nectar strips, leaving flowering margins and cutting pesticide use to support bees and other pollinators around sites.",
+      "bridge": "Providing and maintaining flowering habitat for pollinators is ongoing habitat management for maintenance; sowing new nectar strips also creates habitat, and cutting pesticides reduces a pollution pressure.",
+      "sources": "Pollinator strategy disclosures; agri-environment nectar-margin schemes; corporate 'bee' programmes.",
+      "tags": "pollinator bees nectar margins insects pesticide",
+      "links": [
+        {
+          "id": "2.3.2.2.1",
+          "role": "primary",
+          "name": "Habitat management / maintenance",
+          "short": "Regular habitat management to maintain a habitat, such as a traditional agricultural habitat",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.1"
+        },
+        {
+          "id": "2.3.1.1.2",
+          "role": "also",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "also",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        }
+      ]
+    },
+    {
+      "id": "CA-019",
+      "category": "Species & ongoing management",
+      "action": "Manage a species population that needs active intervention",
+      "description": "Adjusting numbers of an over-abundant or sensitive species on managed land (e.g. deer, geese, or a protected plant) to keep the system in balance.",
+      "bridge": "Ongoing, responsive tuning of a population so it doesn't grow out of bounds or collapse is 'adaptive population management' — management aimed at keeping things approximately as they are.",
+      "sources": "Wildlife management plans; protected-species handling permits; monitoring-driven culls/translocations.",
+      "tags": "population management deer overabundance adaptive control",
+      "links": [
+        {
+          "id": "2.3.2.2.2",
+          "role": "primary",
+          "name": "Adaptive population management",
+          "short": "Ongoing management of a species population e.g. to prevent it from growing too large",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.2"
+        },
+        {
+          "id": "2.3.2.2",
+          "role": "also",
+          "name": "Active ongoing management (for maintenance)",
+          "short": "Ongoing management to keep a habitat or population approximately as it is",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-020",
+      "category": "Species & ongoing management",
+      "action": "Support ex-situ conservation (nurseries, seed banks, breeding)",
+      "description": "Running or funding botanic collections, native-plant nurseries, seed banks or captive-breeding for threatened species tied to the company's region or supply base.",
+      "bridge": "Holding and propagating a species away from its wild site — in a nursery, arboretum, aquarium or seed bank — is 'ex-situ conservation', a safety net alongside in-situ work.",
+      "sources": "Botanic-garden / seed-bank partnerships; ex-situ breeding programmes; species recovery-plan contributions.",
+      "tags": "ex-situ seed bank nursery breeding botanic arboretum",
+      "links": [
+        {
+          "id": "2.3.2.2.3",
+          "role": "primary",
+          "name": "Ex-situ conservation",
+          "short": "Management of a species ex-situ, e.g. in a zoo, arboretum, or botanic garden.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.2.3"
+        },
+        {
+          "id": "1.1.2.1",
+          "role": "also",
+          "name": "Study of species and their dynamic populations",
+          "short": "Study of species and their dynamic populations",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-021",
+      "category": "Species & ongoing management",
+      "action": "Move individuals to help a species colonise suitable habitat",
+      "description": "Actively translocating plants or animals into restored or climatically suitable sites they can't reach on their own.",
+      "bridge": "Physically moving individuals to close a connectivity gap — getting them somewhere they couldn't disperse to — is 'assisted translocation'; where the aim is to track a shifting climate it also supports species range-shifts.",
+      "sources": "Translocation / reintroduction reports; IUCN reintroduction guidelines; assisted-migration trials.",
+      "tags": "translocation assisted migration reintroduction range shift",
+      "links": [
+        {
+          "id": "2.3.1.2.5",
+          "role": "primary",
+          "name": "Assisted translocation",
+          "short": "Improve connectivity by actively moving individuals of a species from one population to another",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.5"
+        },
+        {
+          "id": "2.2.2.2",
+          "role": "also",
+          "name": "Facilitating range-shifts of species",
+          "short": "Design protected area networks so that species range-shifts are possible e.g. following climate warming",
+          "url": "../../nfa-viewer/viewer/#action/2.2.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-022",
+      "category": "Siting, impact avoidance & offsets",
+      "action": "Site new facilities to avoid sensitive habitat",
+      "description": "Choosing where to build (plants, warehouses, solar/wind, roads) so development lands on already-disturbed ground and steers clear of high-value habitat.",
+      "bridge": "Deciding placement so ecological impact is minimised before anything is built is 'spatial impact avoidance' — the first and cheapest step of the mitigation hierarchy.",
+      "sources": "Environmental impact assessments (EIA); siting/screening studies; TNFD LEAP 'Locate' outputs.",
+      "tags": "siting avoidance EIA placement mitigation hierarchy",
+      "links": [
+        {
+          "id": "2.1.1",
+          "role": "primary",
+          "name": "Spatial impact avoidance",
+          "short": "Spatial placement of new development so that ecological impacts are minimized",
+          "url": "../../nfa-viewer/viewer/#action/2.1.1"
+        },
+        {
+          "id": "2.1",
+          "role": "also",
+          "name": "Impact avoidance",
+          "short": "Targeting of what not to do (in development)",
+          "url": "../../nfa-viewer/viewer/#action/2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-023",
+      "category": "Siting, impact avoidance & offsets",
+      "action": "Use technology to cut impact from unavoidable development",
+      "description": "Engineering solutions on infrastructure that stays where it is: fish-friendly turbines, bird-safe glass and power lines, wildlife crossings, quieter piling.",
+      "bridge": "Once you can't avoid a location, technical fixes that reduce the harm from what's built are 'technological impact avoidance' — the engineering tier of the mitigation hierarchy.",
+      "sources": "Infrastructure EIA mitigation commitments; bird/bat collision studies; wildlife-crossing evaluations.",
+      "tags": "bird-safe glass wildlife crossing turbine technology mitigation",
+      "links": [
+        {
+          "id": "2.1.2",
+          "role": "primary",
+          "name": "Technological impact avoidance",
+          "short": "Use of technological solutions to reduce pollution and disturbance from development",
+          "url": "../../nfa-viewer/viewer/#action/2.1.2"
+        },
+        {
+          "id": "2.3.1.2.4",
+          "role": "also",
+          "name": "Reserve network design accounting for connectivity",
+          "short": "Design of reserve networks so that connectivity is accounted for",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.4"
+        }
+      ]
+    },
+    {
+      "id": "CA-024",
+      "category": "Siting, impact avoidance & offsets",
+      "action": "Deliver biodiversity offsets / net-gain compensation",
+      "description": "After avoiding and minimising, funding or creating equivalent habitat elsewhere to compensate for residual impact, aiming at no-net-loss or net-gain.",
+      "bridge": "Compensating for unavoidable residual damage by securing equivalent habitat elsewhere is 'biodiversity offsets (ecological compensation)' — explicitly the last resort after avoidance and minimisation.",
+      "sources": "No-net-loss / net-gain commitments; England BNG-style metrics; offset registries; IFC Performance Standard 6.",
+      "tags": "offset net gain no net loss compensation mitigation hierarchy",
+      "links": [
+        {
+          "id": "2.1.3",
+          "role": "primary",
+          "name": "Biodiversity offsets (ecological compensation)",
+          "short": "After using spatial and technological impact avoidance, use biodiversity offsets to compensate for the remaining impacts.",
+          "url": "../../nfa-viewer/viewer/#action/2.1.3"
+        },
+        {
+          "id": "2.3.1.1.1",
+          "role": "also",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-025",
+      "category": "Siting, impact avoidance & offsets",
+      "action": "Design linear infrastructure to keep habitat connected",
+      "description": "Routing and building roads, rail, pipelines and transmission so they don't sever habitat — underpasses, canopy bridges, vegetated right-of-ways.",
+      "bridge": "Planning a network so connectivity is preserved — designing the layout itself to keep patches linked — is 'reserve network design accounting for connectivity', applied to the built network.",
+      "sources": "Transport/utility ecology assessments; defragmentation programmes; right-of-way vegetation management.",
+      "tags": "infrastructure connectivity underpass right of way defragmentation",
+      "links": [
+        {
+          "id": "2.3.1.2.4",
+          "role": "primary",
+          "name": "Reserve network design accounting for connectivity",
+          "short": "Design of reserve networks so that connectivity is accounted for",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.4"
+        },
+        {
+          "id": "2.1.2",
+          "role": "also",
+          "name": "Technological impact avoidance",
+          "short": "Use of technological solutions to reduce pollution and disturbance from development",
+          "url": "../../nfa-viewer/viewer/#action/2.1.2"
+        },
+        {
+          "id": "2.3.1.2.1",
+          "role": "also",
+          "name": "Dispersal corridors",
+          "short": "Create habitat corridors to facilitate the dispersal of animals between habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-026",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Cut water pollution and improve effluent quality",
+      "description": "Upgrading wastewater treatment, reducing nutrient and chemical loads, and preventing spills from operations.",
+      "bridge": "Lowering the pollutant load that reaches soils and waters removes a widespread pressure so habitats can recover — the atlas's 'reduce pollution'.",
+      "sources": "Effluent/discharge permits and disclosures; CDP Water; ESRS E2 pollution reporting.",
+      "tags": "water pollution effluent wastewater nutrients chemicals",
+      "links": [
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "primary",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        },
+        {
+          "id": "2.1.2",
+          "role": "also",
+          "name": "Technological impact avoidance",
+          "short": "Use of technological solutions to reduce pollution and disturbance from development",
+          "url": "../../nfa-viewer/viewer/#action/2.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-027",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Reduce air emissions, nutrient deposition and acidification",
+      "description": "Cutting NOx, SOx, ammonia and dust that settle on and degrade nearby ecosystems.",
+      "bridge": "Airborne pollutants that fall on habitats are a diffuse pressure; reducing them at the stack is another form of 'reduce pollution'.",
+      "sources": "Air-emissions inventories; permit compliance; ESRS E2; nitrogen deposition studies.",
+      "tags": "air emissions NOx ammonia nitrogen deposition acidification",
+      "links": [
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "primary",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        }
+      ]
+    },
+    {
+      "id": "CA-028",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Reduce plastics, microplastics and packaging leakage",
+      "description": "Redesigning products and packaging and controlling pellet/fibre loss so less plastic escapes into the environment.",
+      "bridge": "Plastic and microplastic escaping to nature is pollution; designing it out and preventing leakage reduces that pressure at source.",
+      "sources": "Operation Clean Sweep; plastic-leakage disclosures; extended producer responsibility reporting.",
+      "tags": "plastic microplastic packaging pellet leakage pollution",
+      "links": [
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "primary",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        },
+        {
+          "id": "2.1.2",
+          "role": "also",
+          "name": "Technological impact avoidance",
+          "short": "Use of technological solutions to reduce pollution and disturbance from development",
+          "url": "../../nfa-viewer/viewer/#action/2.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-029",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Cut light and noise pollution around sites",
+      "description": "Shielding and dimming outdoor lighting and reducing noise so nocturnal and sensitive wildlife near facilities are less disturbed.",
+      "bridge": "Trimming localised disturbance — light spill, noise, human presence — around a site is the atlas's 'reduce (relatively localized) disturbance', easing pressure on species right nearby.",
+      "sources": "Dark-sky / lighting-design standards; noise assessments; site disturbance-management plans.",
+      "tags": "light pollution noise disturbance nocturnal dark sky",
+      "links": [
+        {
+          "id": "2.3.1.1.3.5",
+          "role": "primary",
+          "name": "Reduce (relatively localized) disturbance",
+          "short": "Reduce local disturbance from human presence  and activities to species",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.5"
+        },
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "also",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        }
+      ]
+    },
+    {
+      "id": "CA-030",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Reduce operational water abstraction and restore flows",
+      "description": "Using less water in processes and returning environmental flows so rivers, wetlands and aquifers near operations stay healthy.",
+      "bridge": "Easing a specific, identified pressure — here, over-abstraction drying out a habitat — so deterioration stops is 'mitigate specific threats / pressures'.",
+      "sources": "Water-stewardship (AWS) certification; CDP Water; catchment flow agreements.",
+      "tags": "water abstraction environmental flow stewardship catchment",
+      "links": [
+        {
+          "id": "2.3.2.1.1",
+          "role": "primary",
+          "name": "Mitigate specific threats / pressures",
+          "short": "Targeted action to counteract specific pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.1"
+        },
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "also",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        }
+      ]
+    },
+    {
+      "id": "CA-031",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Reduce land conversion in operations and expansion",
+      "description": "Avoiding clearing natural habitat when building or expanding sites; reusing brownfield and setting no-conversion rules.",
+      "bridge": "Habitat loss from land-use change is the biggest driver of decline; not converting natural land in the first place is 'reduce land conversion and habitat loss'.",
+      "sources": "No-conversion / brownfield-first policies; land-use change disclosures; ESRS E4 land-use metrics.",
+      "tags": "land conversion habitat loss brownfield no conversion land use",
+      "links": [
+        {
+          "id": "2.3.1.1.3.1",
+          "role": "primary",
+          "name": "Reduce land conversion and habitat loss",
+          "short": "Reduce land use pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.1"
+        },
+        {
+          "id": "2.1.1",
+          "role": "also",
+          "name": "Spatial impact avoidance",
+          "short": "Spatial placement of new development so that ecological impacts are minimized",
+          "url": "../../nfa-viewer/viewer/#action/2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-032",
+      "category": "Operations: pollution, resources, disturbance",
+      "action": "Participate in decarbonisation and climate-proof habitats",
+      "description": "Cutting the company's own greenhouse-gas emissions and planning managed land so it can cope with a changing climate.",
+      "bridge": "The atlas frames climate action two ways — taking part in CO2 reductions, and proactively planning habitats to withstand change; both sit under 'resist negative effects of climate change'.",
+      "sources": "SBTi climate targets; CDP Climate; TNFD/CSRD climate-nature linkage; adaptation plans.",
+      "tags": "climate decarbonisation net zero adaptation resilience CO2",
+      "links": [
+        {
+          "id": "2.3.1.1.3.6",
+          "role": "primary",
+          "name": "Resist negative effects of climate change",
+          "short": "Includes 1) participation in CO2 reductions and 2) proactive planning of Nature-Friendly Actions, anticipating climate warming.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.6"
+        },
+        {
+          "id": "2.2.2.2",
+          "role": "also",
+          "name": "Facilitating range-shifts of species",
+          "short": "Design protected area networks so that species range-shifts are possible e.g. following climate warming",
+          "url": "../../nfa-viewer/viewer/#action/2.2.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-033",
+      "category": "Supply chain & sourcing",
+      "action": "Commit to deforestation- and conversion-free sourcing",
+      "description": "Requiring that commodities like palm oil, soy, beef, pulp, cocoa and rubber are not linked to clearing forests or other natural ecosystems.",
+      "bridge": "A no-deforestation rule reaches up the supply chain to stop habitat being converted for what you buy — 'reduce land conversion and habitat loss', driven from the demand side.",
+      "sources": "EU Deforestation Regulation (EUDR); Accountability Framework; no-deforestation commitments; Forest 500.",
+      "tags": "deforestation conversion-free palm soy cocoa rubber pulp supply",
+      "links": [
+        {
+          "id": "2.3.1.1.3.1",
+          "role": "primary",
+          "name": "Reduce land conversion and habitat loss",
+          "short": "Reduce land use pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.1"
+        },
+        {
+          "id": "2.3.1.1.3.2",
+          "role": "also",
+          "name": "Reduce impacts from resource extraction",
+          "short": "Reduce pressures from resource extraction such as forestry or fisheries",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-034",
+      "category": "Supply chain & sourcing",
+      "action": "Source certified sustainable raw materials",
+      "description": "Buying inputs under credible certification (FSC/PEFC for wood, RSPO for palm, MSC/ASC for seafood, RTRS, organic/regenerative).",
+      "bridge": "Certification pushes gentler extraction — selective logging, well-managed fisheries, lower-impact farming — so sourcing eases 'impacts from resource extraction' at the production end.",
+      "sources": "Chain-of-custody certificates (FSC/PEFC/RSPO/MSC/ASC); procurement-policy disclosures.",
+      "tags": "certification FSC RSPO MSC ASC sustainable sourcing procurement",
+      "links": [
+        {
+          "id": "2.3.1.1.3.2",
+          "role": "primary",
+          "name": "Reduce impacts from resource extraction",
+          "short": "Reduce pressures from resource extraction such as forestry or fisheries",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.2"
+        },
+        {
+          "id": "2.3.2.1.1",
+          "role": "also",
+          "name": "Mitigate specific threats / pressures",
+          "short": "Targeted action to counteract specific pressures",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-035",
+      "category": "Supply chain & sourcing",
+      "action": "Trace the supply chain and map where nature impact occurs",
+      "description": "Collecting supplier, volume and origin data down to farm/forest/fishery level to know where biodiversity pressure actually happens.",
+      "bridge": "Gathering supply-chain data to understand where and how operations press on nature is, at root, 'study of anthropogenic pressures' — the information step that everything else depends on.",
+      "sources": "Traceability platforms; TNFD LEAP 'Locate/Evaluate'; commodity origin mapping; supplier surveys.",
+      "tags": "traceability supply chain mapping origin data pressures",
+      "links": [
+        {
+          "id": "1.1.1",
+          "role": "primary",
+          "name": "Study of anthropogenic pressures",
+          "short": "Study of the effects of pressures on nature",
+          "url": "../../nfa-viewer/viewer/#action/1.1.1"
+        },
+        {
+          "id": "1.1.2.2",
+          "role": "also",
+          "name": "Study of habitat types and ecosystems",
+          "short": "Study of habitat types and ecosystems",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-036",
+      "category": "Supply chain & sourcing",
+      "action": "Fund conservation at overseas production origins",
+      "description": "Supporting habitat protection, agroforestry or restoration around the farms, plantations and fisheries that supply the company abroad.",
+      "bridge": "Backing on-the-ground restoration or protection at sourcing landscapes puts real habitat work in — restoration where degraded, protection where intact — at the origin of the supply chain.",
+      "sources": "Landscape/jurisdictional programmes; origin-conservation project reports; supplier capacity-building.",
+      "tags": "origin sourcing landscape agroforestry overseas restoration",
+      "links": [
+        {
+          "id": "2.3.1.1.1",
+          "role": "primary",
+          "name": "Habitat restoration",
+          "short": "Take actions to improve the structural characteristics of a habitat to allow recovery towards a more natural state. \n\nHere, the objective is to return towards an ecosystem or habitat type that has historically been at the location.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.1"
+        },
+        {
+          "id": "2.2.1.1",
+          "role": "also",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        },
+        {
+          "id": "1.2.2",
+          "role": "also",
+          "name": "Institutional capacity building",
+          "short": "Strengthening an organization’s ability to design and implement nature-friendly actions",
+          "url": "../../nfa-viewer/viewer/#action/1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-037",
+      "category": "Supply chain & sourcing",
+      "action": "Promote lower-impact farming with suppliers",
+      "description": "Helping supplying farmers adopt cover crops, reduced tillage, buffer strips, IPM and less agro-chemical use.",
+      "bridge": "Cutting agro-chemical run-off and building field margins reduces the pollution pressure farming puts on nearby habitat, and softens land use in the farmed matrix around it.",
+      "sources": "Regenerative-agriculture programmes; IPM guidance; supplier field-margin/buffer schemes.",
+      "tags": "regenerative agriculture IPM buffer strips agro-chemicals farming",
+      "links": [
+        {
+          "id": "2.3.1.1.3.3",
+          "role": "primary",
+          "name": "Reduce pollution",
+          "short": "Reduce pressures from significant pollution",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.3"
+        },
+        {
+          "id": "2.3.2.1.2",
+          "role": "also",
+          "name": "Buffer protected areas / soften land-use in the habitat matrix",
+          "short": "Establish low-intensity land use zones around and between protected areas to stop habitat deterioration and reduce disturbance inside the protected areas themselves.\n\nAgro-forestry schemes are one example of reduced-intensity activity.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-038",
+      "category": "Products & the built environment",
+      "action": "Design buildings and neighbourhoods to increase greenery",
+      "description": "Home-builders and developers adding gardens, street trees, hedges, ponds and native planting into housing and mixed-use projects.",
+      "bridge": "Weaving new greenery into developments builds habitat where there was pavement — created (novel) ecosystems — and, done as a network, adds stepping stones through the neighbourhood.",
+      "sources": "Green-building schemes (CASBEE/LEED/BREEAM); developer biodiversity guidelines; urban-greening ordinances.",
+      "tags": "housing development urban greening street trees gardens design",
+      "links": [
+        {
+          "id": "2.3.1.1.2",
+          "role": "primary",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        },
+        {
+          "id": "2.3.1.2.2",
+          "role": "also",
+          "name": "Stepping stones",
+          "short": "Restore small habitat patches between larger ones to facilitate the movement of animals between bigger habitat patches",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-039",
+      "category": "Products & the built environment",
+      "action": "Design products to avoid harming wildlife in use",
+      "description": "Removing features that hurt nature downstream: bird-safe glazing, wildlife-friendly netting, non-toxic materials, tackle/gear that reduces bycatch.",
+      "bridge": "Engineering the harm out of a product so it disturbs or kills less wildlife in service is 'technological impact avoidance' carried into product design.",
+      "sources": "Product eco-design standards; bird-collision certification; bycatch-reduction gear studies.",
+      "tags": "product design bird-safe glazing bycatch wildlife-friendly",
+      "links": [
+        {
+          "id": "2.1.2",
+          "role": "primary",
+          "name": "Technological impact avoidance",
+          "short": "Use of technological solutions to reduce pollution and disturbance from development",
+          "url": "../../nfa-viewer/viewer/#action/2.1.2"
+        },
+        {
+          "id": "2.3.1.1.3.5",
+          "role": "also",
+          "name": "Reduce (relatively localized) disturbance",
+          "short": "Reduce local disturbance from human presence  and activities to species",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.3.5"
+        }
+      ]
+    },
+    {
+      "id": "CA-040",
+      "category": "Products & the built environment",
+      "action": "Offer products/services that help others act for nature",
+      "description": "Selling native seed mixes, habitat structures, monitoring sensors, nature-based-solution engineering, or green-finance products.",
+      "bridge": "Giving other organisations the tools, materials and know-how to act builds their capacity to design and deliver nature-friendly action — 'institutional capacity building', via the market.",
+      "sources": "Product catalogues; NbS engineering case studies; green-finance product disclosures.",
+      "tags": "products native seed NbS sensors green finance enablement",
+      "links": [
+        {
+          "id": "1.2.2",
+          "role": "primary",
+          "name": "Institutional capacity building",
+          "short": "Strengthening an organization’s ability to design and implement nature-friendly actions",
+          "url": "../../nfa-viewer/viewer/#action/1.2.2"
+        },
+        {
+          "id": "2.3.1.1.2",
+          "role": "also",
+          "name": "Creation of novel ecosystems",
+          "short": "Creation of novel ecosystems is like habitat restoration, but the aim is not an old habitat type, but something new.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.1.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-041",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Survey and monitor species on and around sites",
+      "description": "Running biodiversity surveys — camera traps, eDNA, bird and plant counts, bioacoustics — to know what lives on managed land and how it changes.",
+      "bridge": "Finding out which species are present and how their populations move over time is 'study of species and their dynamic populations' — the monitoring that tells you whether anything else is working.",
+      "sources": "Site biodiversity monitoring reports; eDNA/camera-trap studies; citizen-science datasets; GBIF contributions.",
+      "tags": "monitoring survey species eDNA camera trap bioacoustics",
+      "links": [
+        {
+          "id": "1.1.2.1",
+          "role": "primary",
+          "name": "Study of species and their dynamic populations",
+          "short": "Study of species and their dynamic populations",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.1"
+        },
+        {
+          "id": "1.1.2",
+          "role": "also",
+          "name": "Study of biodiversity",
+          "short": "Study of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-042",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Map and assess habitats and ecosystem condition",
+      "description": "Mapping habitat types and their condition across owned land and the wider footprint, often with remote sensing and GIS.",
+      "bridge": "Characterising which habitats you have and what state they're in is 'study of habitat types and ecosystems' — the baseline map that siting, restoration and target-setting all build on.",
+      "sources": "Habitat maps; remote-sensing condition assessments; TNFD LEAP 'Locate'; ecosystem-extent metrics.",
+      "tags": "habitat mapping ecosystem condition GIS remote sensing baseline",
+      "links": [
+        {
+          "id": "1.1.2.2",
+          "role": "primary",
+          "name": "Study of habitat types and ecosystems",
+          "short": "Study of habitat types and ecosystems",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.2"
+        },
+        {
+          "id": "1.1.2",
+          "role": "also",
+          "name": "Study of biodiversity",
+          "short": "Study of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-043",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Assess the company's pressures, impacts and dependencies on nature",
+      "description": "Systematically working out how operations and value chain press on nature and depend on it (drivers of change, dependencies).",
+      "bridge": "Studying how human activity — here, the business — affects nature is 'study of anthropogenic pressures'; done well it also surfaces the company's dependencies, the flip side of the same analysis.",
+      "sources": "TNFD LEAP; SBTN materiality screening; ENCORE dependency analysis; ESRS E4 impact/dependency assessment.",
+      "tags": "pressures impacts dependencies TNFD LEAP materiality ENCORE",
+      "links": [
+        {
+          "id": "1.1.1",
+          "role": "primary",
+          "name": "Study of anthropogenic pressures",
+          "short": "Study of the effects of pressures on nature",
+          "url": "../../nfa-viewer/viewer/#action/1.1.1"
+        },
+        {
+          "id": "1.1.2.2",
+          "role": "also",
+          "name": "Study of habitat types and ecosystems",
+          "short": "Study of habitat types and ecosystems",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-044",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Fund external research and academic partnerships",
+      "description": "Grants, fellowships and joint studies with universities and institutes on species, ecosystems, restoration methods or monitoring tools.",
+      "bridge": "Paying for research that deepens understanding of species and ecosystems feeds the whole 'study of dynamic populations and ecosystems' branch — better knowledge for everyone's later action.",
+      "sources": "Research-grant announcements; university partnership reports; co-authored papers; open-data releases.",
+      "tags": "research grant academic partnership funding science study",
+      "links": [
+        {
+          "id": "1.1.2",
+          "role": "primary",
+          "name": "Study of biodiversity",
+          "short": "Study of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2"
+        },
+        {
+          "id": "1.1.1",
+          "role": "also",
+          "name": "Study of anthropogenic pressures",
+          "short": "Study of the effects of pressures on nature",
+          "url": "../../nfa-viewer/viewer/#action/1.1.1"
+        },
+        {
+          "id": "1.1.2.2",
+          "role": "also",
+          "name": "Study of habitat types and ecosystems",
+          "short": "Study of habitat types and ecosystems",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-045",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Disclose nature-related information (TNFD / CSRD-ESRS / CDP)",
+      "description": "Publishing structured, comparable information about the company's nature impacts, dependencies, risks and targets.",
+      "bridge": "Disclosure turns assessment into governance: setting and reporting objectives and targets is part of 'design of conservation policy and goals' — deciding, and committing to, what the organisation aims for.",
+      "sources": "TNFD-aligned reports; CSRD/ESRS E4; GRI 304; CDP Forests/Water; SBTN target validation.",
+      "tags": "disclosure TNFD CSRD ESRS CDP GRI targets governance",
+      "links": [
+        {
+          "id": "1.2.1",
+          "role": "primary",
+          "name": "Design of conservation policy and goals",
+          "short": "Improvement of policy and goals (targets) for better maintenance and improvement of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.2.1"
+        },
+        {
+          "id": "1.1.1",
+          "role": "also",
+          "name": "Study of anthropogenic pressures",
+          "short": "Study of the effects of pressures on nature",
+          "url": "../../nfa-viewer/viewer/#action/1.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-046",
+      "category": "Knowledge, monitoring & disclosure",
+      "action": "Set science-based / measurable nature targets",
+      "description": "Adopting quantified goals for no-conversion, restoration area, water, pollution and species outcomes, and tracking against them.",
+      "bridge": "Choosing concrete, science-based objectives and the goals to hit is the core of 'design of conservation policy and goals' — the target-setting that steers all the implementation actions.",
+      "sources": "SBTN science-based targets for nature; corporate nature strategies; net-gain/no-net-loss commitments.",
+      "tags": "targets science-based SBTN goals nature positive strategy",
+      "links": [
+        {
+          "id": "1.2.1",
+          "role": "primary",
+          "name": "Design of conservation policy and goals",
+          "short": "Improvement of policy and goals (targets) for better maintenance and improvement of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.2.1"
+        },
+        {
+          "id": "1.2.2",
+          "role": "also",
+          "name": "Institutional capacity building",
+          "short": "Strengthening an organization’s ability to design and implement nature-friendly actions",
+          "url": "../../nfa-viewer/viewer/#action/1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "CA-047",
+      "category": "Finance, policy & engagement",
+      "action": "Provide conservation finance and philanthropic funding",
+      "description": "Donating to or investing in conservation: grants to NGOs, conservation trust funds, biodiversity credits, blended-finance vehicles.",
+      "bridge": "Money that lets conservation organisations do more strengthens their ability to design and deliver action — 'institutional capacity building' — with the on-the-ground protection or restoration following from it.",
+      "sources": "Foundation/CSR grant reports; conservation trust funds; biodiversity-credit purchases; impact-investment disclosures.",
+      "tags": "finance philanthropy grants funding biodiversity credits investment",
+      "links": [
+        {
+          "id": "1.2.2",
+          "role": "primary",
+          "name": "Institutional capacity building",
+          "short": "Strengthening an organization’s ability to design and implement nature-friendly actions",
+          "url": "../../nfa-viewer/viewer/#action/1.2.2"
+        },
+        {
+          "id": "2.2.1.1",
+          "role": "also",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-048",
+      "category": "Finance, policy & engagement",
+      "action": "Build internal capacity and governance for nature",
+      "description": "Training staff, appointing accountable owners, embedding nature in risk and board oversight, and building the skills to act.",
+      "bridge": "Strengthening the organisation's own ability to design and implement nature-friendly action — people, skills, governance — is exactly 'institutional capacity building'.",
+      "sources": "Governance disclosures; nature-competency training; internal standards; board-oversight statements.",
+      "tags": "capacity governance training board oversight skills internal",
+      "links": [
+        {
+          "id": "1.2.2",
+          "role": "primary",
+          "name": "Institutional capacity building",
+          "short": "Strengthening an organization’s ability to design and implement nature-friendly actions",
+          "url": "../../nfa-viewer/viewer/#action/1.2.2"
+        },
+        {
+          "id": "1.2.1",
+          "role": "also",
+          "name": "Design of conservation policy and goals",
+          "short": "Improvement of policy and goals (targets) for better maintenance and improvement of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-049",
+      "category": "Finance, policy & engagement",
+      "action": "Engage employees, communities and local stakeholders",
+      "description": "Volunteer restoration days, citizen-science, environmental education, and working with residents and Indigenous/local groups near sites.",
+      "bridge": "Bringing employees, the public and local stakeholders into the work — and listening to them — is 'public engagement', which builds the support and local knowledge that durable action needs.",
+      "sources": "Volunteer/citizen-science programme reports; community agreements; environmental-education partnerships.",
+      "tags": "engagement employees community citizen science volunteers education",
+      "links": [
+        {
+          "id": "1.2.3",
+          "role": "primary",
+          "name": "Public engagement",
+          "short": "Engaging the public and (local) stakeholders",
+          "url": "../../nfa-viewer/viewer/#action/1.2.3"
+        },
+        {
+          "id": "1.1.2.1",
+          "role": "also",
+          "name": "Study of species and their dynamic populations",
+          "short": "Study of species and their dynamic populations",
+          "url": "../../nfa-viewer/viewer/#action/1.1.2.1"
+        }
+      ]
+    },
+    {
+      "id": "CA-050",
+      "category": "Finance, policy & engagement",
+      "action": "Advocate for stronger conservation policy and standards",
+      "description": "Using the company's voice — coalitions, consultations, sector standards — to push for better nature policy and rules.",
+      "bridge": "Working to improve the policies, goals and targets that govern conservation — beyond the firm's own fence line — is 'design of conservation policy and goals' exercised through advocacy.",
+      "sources": "Business-for-Nature coalitions; policy-consultation submissions; sector standard-setting; responsible-advocacy disclosures.",
+      "tags": "advocacy policy coalition standards lobbying nature positive",
+      "links": [
+        {
+          "id": "1.2.1",
+          "role": "primary",
+          "name": "Design of conservation policy and goals",
+          "short": "Improvement of policy and goals (targets) for better maintenance and improvement of biodiversity",
+          "url": "../../nfa-viewer/viewer/#action/1.2.1"
+        },
+        {
+          "id": "1.2.3",
+          "role": "also",
+          "name": "Public engagement",
+          "short": "Engaging the public and (local) stakeholders",
+          "url": "../../nfa-viewer/viewer/#action/1.2.3"
+        }
+      ]
+    },
+    {
+      "id": "CA-051",
+      "category": "Finance, policy & engagement",
+      "action": "Soften land use in the matrix around protected areas",
+      "description": "Where the company operates next to reserves, running lower-intensity, wildlife-friendly land use as a buffer around the core.",
+      "bridge": "Managing surrounding land at lower intensity so the protected core is shielded is 'buffer protected areas / soften land-use in the habitat matrix' — reducing edge pressures on the reserve.",
+      "sources": "Buffer-zone agreements; low-intensity land-use plans; reserve-adjacency stewardship.",
+      "tags": "buffer matrix low intensity land use protected area edge",
+      "links": [
+        {
+          "id": "2.3.2.1.2",
+          "role": "primary",
+          "name": "Buffer protected areas / soften land-use in the habitat matrix",
+          "short": "Establish low-intensity land use zones around and between protected areas to stop habitat deterioration and reduce disturbance inside the protected areas themselves.\n\nAgro-forestry schemes are one example of reduced-intensity activity.",
+          "url": "../../nfa-viewer/viewer/#action/2.3.2.1.2"
+        },
+        {
+          "id": "2.2.1.1",
+          "role": "also",
+          "name": "Increase number and size of reserves",
+          "short": "Expand protected area networks with new areas and by expanding existing protected areas",
+          "url": "../../nfa-viewer/viewer/#action/2.2.1.1"
+        }
+      ]
+    }
+  ]
+}
